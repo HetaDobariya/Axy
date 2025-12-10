@@ -1,7 +1,11 @@
 import logo from './logo.svg';
 import './App.css';
+import Test from './test.js';
 
 function App() {
+
+  const currentTimestamp = new Date().toLocaleTimeString();
+
   return (
     <div className="App">
       <header className="App-header">
@@ -17,6 +21,7 @@ function App() {
         >
           Learn React
         </a>
+        <Test currentTime={currentTimestamp} />
       </header>
     </div>
   );
